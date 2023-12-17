@@ -9,5 +9,5 @@ Fields are editable by pressing the ✏️ and editable fields support github st
 ## New Characters
 When you create a new character the information is automatically populated into your character sheet. Once you modify your character you cannot restore details back to a default character (maybe in a future update.) Currently, the site only supports the classes listed on the (official playsheets)[https://dungeon-world.com/downloads/Dungeon_World_Play_Sheets.pdf] from the Dungeon World website.
 
-## Bugs
-### This site is currently in Beta! If you found a bug __please report an [issue](https://github.com/sheibeck/dwcompanion/issues)__ and give as much detail as you can about how to reproduce the issue. Also include the browser you are using and if you are on mobile, desktop, mac, windows, etc. This site is free, and as such, I'll do the best I can to address issues as time permits. Please be patient with me.
+## Issues
+This site is currently in Beta! If you found a bug __please report an [issue](https://github.com/sheibeck/dwcompanion/issues)__ and give as much detail as you can about how to reproduce the issue. Also include the browser you are using and if you are on mobile, desktop, mac, windows, etc. This site is free, and as such, I'll do the best I can to address issues as time permits. Please be patient with me.
