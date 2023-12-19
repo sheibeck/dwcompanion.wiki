@@ -3,6 +3,9 @@ This site is for creating and managing your Dungeon World Characters. More infor
 ## Saving
 **YOU MUST USE THE SAVE BUTTON** at the bottom of the page in order to save any changes permanently! I suggest saving early and saving often.
 
+## Printing
+When you print turn off the margins and print in portrait mode to get the best results.
+
 ## Editing
 Fields are editable by pressing the ✏️ and editable fields support github style markdown. If you add or edit the default fields it could affect the print layout. Use the + button to add new items, the 🗑️ will delete items. Using the 💾 will close the editor while using the cancel 🔴 will discard your changes. 
 
