@@ -9,8 +9,18 @@ When you print turn off the margins and print in portrait mode to get the best r
 ## Editing
 Fields are editable by pressing the ✏️ and editable fields support github style markdown. If you add or edit the default fields it could affect the print layout. Use the + button to add new items, the 🗑️ will delete items. Using the 💾 will close the editor while using the cancel 🔴 will discard your changes. 
 
-## New Characters
+## Characters
 When you create a new character the information is automatically populated into your character sheet. Once you modify your character you cannot restore details back to a default character (maybe in a future update.) Currently, the site only supports the classes listed on the (official playsheets)[https://dungeon-world.com/downloads/Dungeon_World_Play_Sheets.pdf] from the Dungeon World website.
+
+## Fronts
+You can create your own fronts. A default template using markdown is supplied by default. When you save it, it will take the first line of the template and auto populate the name of your front with the title you provided.
+
+### AI Generated Fronts (experimental)
+If you have an OpenAI API Key you can use the generate button to have OpenAI generate a front for you. Behind the scenes is a custom assistant that's using the front creation rules from Dungeon World. You'll be asked to supply your API Key and it stores it on your local storage. The keys are not stored anywhere but the machine you are on. Using the AI can get expensive, and since this is a free site I cannot afford to give everyone free API access. If you want to delete your API key, you'll need to open your browsers dev tools and clear your local storage for the site -- that's where it's stored. 
+
+Again, this is experimental. If you have issues, open up your dev tools in your browser and look for any script errors and report what you find along with any other data by creating an [issue](https://github.com/sheibeck/dwcompanion/issues) and I'll help if I can. 
+
+Here's an example of a front created by the assistant [Example AI Generated Front](TBD)
 
 ## Issues
 This site is currently in Beta! If you found a bug __please report an [issue](https://github.com/sheibeck/dwcompanion/issues)__ and give as much detail as you can about how to reproduce the issue. Also include the browser you are using and if you are on mobile, desktop, mac, windows, etc. This site is free, and as such, I'll do the best I can to address issues as time permits. Please be patient with me.
