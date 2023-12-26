@@ -4,7 +4,7 @@ This site is for creating and managing your Dungeon World Characters. More infor
 **YOU MUST USE THE SAVE BUTTON** at the bottom of the page in order to save any changes permanently! I suggest saving early and saving often.
 
 ## Printing
-When you print turn off the margins, include background images, and print in portrait mode to get the best results.
+When you print character sheets turn off the margins, include background images, and print in portrait mode to get the best results. When you print fronts, if they are longer than 1 page, turn the default margins on for best printing.
 
 ## Editing
 Fields are editable by pressing the ✏️ and editable fields support github style markdown. If you add or edit the default fields it could affect the print layout. Use the + button to add new items, the 🗑️ will delete items. Using the 💾 will close the editor while using the cancel 🔴 will discard your changes. 
