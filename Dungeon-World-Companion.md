@@ -30,7 +30,7 @@ Here are some example fronts and steadings created by the AI:
   * [Example AI-Generated Steading](https://dungeon-world-companion.com/steading/2dmgiAfe8Ewc9ZG93b3V2s)
 
 ## Maps
-You can create your own maps and add points of interest to them. If you choose the `Steading` type for your point of interest you can link it to one of your Steadings. Maps require you to upload an SVG image of a map you want to use for your base. The points are added as an overlay on top of this map, so it's recommended you upload an empty map. It must be in SVG format and we recommend you use the incredible [Perilous Shores](https://watabou.itch.io/perilous-shores) app to create a map which can be downloaded in SVG format.
+You can upload your maps and add points of interest to them. If you choose the `Steading` type for your point of interest you can link it to one of your Steadings. Maps require you to upload an SVG image of a map you want to use for your base. The points of interest are added as an overlay on top of this map. The map you upload must be in SVG format, we recommend you use the incredible [Perilous Shores](https://watabou.itch.io/perilous-shores) app to create a map that can be downloaded in SVG format.
 
 ## Tools
 This is a list of helpful tools and links for aiding in your gameplay.
