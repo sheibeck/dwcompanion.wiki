@@ -24,13 +24,16 @@ The keys are not stored anywhere but the machine you are on. Using the AI can ge
 #### AI Issues
 Again, this is experimental. If you have issues, open up your dev tools in your browser look for any script errors, and report what you find along with any other data by creating an [issue](https://github.com/sheibeck/dwcompanion/issues) and I'll help if I can. 
 
-#### Example
+#### AI Examples
 Here are some example fronts and steadings created by the AI:
   * [Example AI-Generated Front](https://dungeon-world-companion.com/front/jgwUVfFe2UZfMstTd1Ee7f)
   * [Example AI-Generated Steading](https://dungeon-world-companion.com/steading/2dmgiAfe8Ewc9ZG93b3V2s)
 
 ## Maps
 You can upload your maps and add points of interest to them. If you choose the `Steading` type for your point of interest you can link it to one of your Steadings. Maps require you to upload an SVG image of a map you want to use for your base. The points of interest are added as an overlay on top of this map. The map you upload must be in SVG format, we recommend you use the incredible [Perilous Shores](https://watabou.itch.io/perilous-shores) app to create a map that can be downloaded in SVG format.
+
+### Example Map
+Here is an example map that uses different types of points of interest: [Wintersgale](https://dungeon-world-companion.com/map/7e7viiBkdCr3KNWBYaxvon)
 
 ## Tools
 This is a list of helpful tools and links for aiding in your gameplay.
